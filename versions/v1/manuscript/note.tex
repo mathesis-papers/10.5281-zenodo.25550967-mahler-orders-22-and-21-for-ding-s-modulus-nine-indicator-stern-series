@@ -1,0 +1,423 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Mahler orders 22 and 21 for Ding's modulus-nine indicator Stern series},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Mahler equations and algebraic independence; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Mahler orders 22 and 21 for Ding's\\modulus-nine indicator Stern series}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For Ding's open problem~5 (arXiv:2612.17056v2, \S13, p.~41), we use
+two shift identities to prove that the modulus-nine indicator Stern
+series has least homogeneous $2$-Mahler order $22$.
+Allowing a nonzero rational right-hand side gives order $21$.
+Among the first $23$ binary dilations and the constant series $1$,
+every subset of size $22$ is linearly independent over $\mathbb C(x)$.
+We recover the active states from the dilations and use their growth
+to prove algebraic independence from the classical Stern series.
+\end{abstract}
+
+\section{The question and the answer}
+
+Among the problems that \textquotedblleft remain open\textquotedblright{}
+in Ding \cite[\S13, p.~41]{ding}, item~5 reads
+\begin{quote}
+\textquotedblleft Determine the minimal $2$-Mahler functional equations satisfied by the
+generating functions of $a_m(n)$, $b_2(n)$, and $s_{\mathrm{TM}}(n)$,
+and establish their transcendence over $\mathbb Q(x)$ and algebraic
+independence relative to the Stern generating function.\textquotedblright
+\end{quote}
+We obtain order $22$ for $a_9$. In Ding's notation \cite[(10.1), p.~31]{ding},
+$a=a_9$ has $a(0)=0$, $a(1)=1$ and
+\[
+ a(2n)=a(n),\qquad
+ a(2n+1)=a(n)+a\bigl(n+\mathbf 1_{\{9\nmid a(n)\}}\bigr)
+ \qquad(n\ge1).
+\]
+The indicator is one when $9\nmid a(n)$ and zero otherwise.
+Only the test uses the modulus. The terms themselves are integers.
+
+\begin{theorem}\label{main}
+For $A_9(x)=\sum_{n\ge0}a_9(n)x^n$ with Ding's modulus-nine
+indicator sequence $a_9$ \cite[(10.1), p.~31]{ding},
+the least integer $k\ge0$ admitting an equation
+\[
+  \sum_{i=0}^k p_i(x) A_9(x^{2^i})=0,\qquad p_k\ne0,
+\]
+is $22$, both for $p_i\in\mathbb Q[x]$ in $\mathbb Q[[x]]$ and for
+$p_i\in\mathbb Q(x)$ in the formal Laurent series field $\mathbb Q((x))$.
+Formula~\eqref{minors} gives polynomial coefficients attaining this order.
+\end{theorem}
+
+Ding's Theorem~7 \cite[(10.6), pp.~33--34]{ding} gives $2$-kernel rank
+$24$ at both moduli eight and nine. This is the dimension over $\mathbb Q$
+of the span of the sequences $(a_m(2^e n+r))_{n\ge0}$ for
+$e\ge0$, $0\le r<2^e$. Multiplication by $x$ makes a unit shift into
+a linear dependence of series. Ma and Zhang find three shifts and
+order $21$ at modulus eight \cite[Theorem~1 and \S3]{eight}.
+Here two shifts suffice, and weighted degree bounds exclude further relations.
+
+\section{Two shifts in the digit representation}
+
+We specialize Ding's projective states and digit maps
+\cite[(10.2)--(10.3), p.~31, Lemma~8, pp.~31--32, and proof of Theorem~7, p.~34]{ding}.
+All indices start at zero. For $n>0$ let $(u,v)=(a(n),a(n+1))$.
+When $9\nmid u$, appending a binary digit gives the pair
+\[
+    0\mapsto (u,u+v),\qquad 1\mapsto (u+v,v).
+\]
+Both maps preserve coprimality, starting at $(1,1)$ for $n=1$.
+When $9\mid u$, the new first value is $u$ or $2u$, respectively,
+and remains divisible by nine. We then retain just the first value.
+Thus before divisibility occurs at least one entry is a unit modulo nine.
+
+Normalize the residue pair by dividing by its first entry if that entry
+is a unit, and otherwise by its second entry. The active classes are
+\[
+  \theta_j=(1,j)\ (0\le j\le8),\qquad \theta_9=(3,1),\quad\theta_{10}=(6,1).
+\]
+Define a column $w(n)$ of length $24$ with all unspecified entries zero.
+Let $w(0)$ be the first basis vector. In class $\theta_j$ put $(u,v)$ in
+positions $2j+1,2j+2$. When $9\mid u$ and $n>0$, put $u$ in position $23$.
+
+For $d=0,1$ define $T_d$ by applying the corresponding pair map to
+each active block, routing the result according to the transformed
+class, and summing contributions. A zero first residue sends just the
+new first value to position $23$. That position itself has multiplier
+$1+d$. Position zero loops on digit zero and sends its value to both
+positions $3,4$ on digit one. This specifies two integer matrices since
+the maps commute with unit scaling modulo nine. We have
+$w(2n+d)=T_dw(n)$ for all $n\ge0$. Let $\ell$ sum the odd positions,
+so $a(n)=\ell w(n)$.
+
+Write $R(x)=\sum_{n\ge0}w(n)x^n$. The useful identities are
+\begin{equation}\label{shifts}
+ R_{19}(x)=xR_{14}(x),\qquad R_{21}(x)=xR_8(x).
+\end{equation}
+Indeed, take $(i,j)=(19,14)$ or $(21,8)$.
+For any column $z$, the maps give
+\[
+  (T_1z)_i=(T_0z)_j,\qquad (T_0z)_i=z_i,\qquad (T_1z)_j=z_j.
+\]
+For the first equality the common values are $z_{11}+z_{12}$ and
+$z_5+z_6$, respectively. For the other two, digit zero fixes classes
+$(3,1),(6,1)$ and digit one fixes $(1,6),(1,3)$ projectively.
+Each digit map is invertible on projective classes before absorption.
+Thus $w_i(n+1)=w_j(n)$ holds directly for $n=2m$ and reduces to
+$w_i(m+1)=w_j(m)$ for $n=2m+1$. Induction and $w_i(0)=0$ give
+\eqref{shifts}.
+
+Let $P$ delete positions $19,21$, preserving the order of the other entries.
+Put $V=PR$ and let $E(x)$ reinsert $xV_{14}$ and $xV_8$ at the deleted
+positions. Then $R=E(x)V$. Splitting $R$ into even and odd powers gives
+\begin{equation}\label{system}
+\begin{aligned}
+ V(x)&=N(x)V(x^2), & N(x)&=P(T_0+xT_1)E(x^2),\\
+ A_9(x)&=c(x)V(x), & c(x)&=\ell E(x).
+\end{aligned}
+\end{equation}
+
+\newpage
+\section{From a finite minor to arbitrary degrees}
+
+We adapt the section argument of Adamczewski and Faverjon
+\cite[Lemma~6.5, p.~33]{af}. A uniform bound of three would give
+$88$ columns. We use the degrees of individual columns to reduce
+this to $46$.
+
+Give positions $8,14$ of $V$ the bound $b_j=2$ and all other positions
+the bound $b_j=1$. With $\deg 0=-\infty$, we claim that
+\begin{equation}\label{bound}
+             \deg N_{ij}\le 2b_j-b_i.
+\end{equation}
+Only columns $8,14$ receive terms from the two insertions, so their
+degrees are at most three and all others have degree at most one.
+For either exceptional row $i=8,14$ the digit identities above give
+$(N z)_i=z_{i-3}+z_{i-2}+xz_i$ for a column $z$ of length $22$.
+This proves the stronger bounds in those two rows.
+
+Let $H$ have columns indexed lexicographically by $(j,d)$, with
+$0\le j<22$ and $0\le d\le b_j$. Its $46$ rows use, in increasing order,
+the integers in
+\[
+ [0,19]\cup[21,27]\cup[29,36]\cup
+ \{38,46,47,48,51,64,68,69,71,72,92\}.
+\]
+Put $H_{n,(j,d)}=[x^n]x^d V_j(x)$, where $[x^n]$ extracts a coefficient.
+The two determinants we need are
+\begin{equation}\label{small}
+ \det H\equiv62,\qquad \det N(0)\equiv1\pmod{101}.
+\end{equation}
+Here and below the following procedure reproduces the calculations.
+Start at $w(0)$ and form $w(m)=T_{m\bmod 2}w(\lfloor m/2\rfloor)$
+for $1\le m\le92$. Enter $(Pw(n-d))_j$ if $n\ge d$ and zero otherwise.
+For each square matrix work modulo $101$. In column $h$, swap the first
+row $k\ge h$ with nonzero entry there into row $h$, returning zero if
+none exists. For each $i>h$ subtract row $h$ times the ratio of entries
+$i,h$ and $h,h$ from row $i$. Multiply the diagonal entries and change
+sign for each nontrivial swap.
+
+Suppose a polynomial row $r$ over $\mathbb Q$ satisfies $rV=0$.
+Choose an integer $D\ge0$ with $\deg r_j\le b_j+D$ for all $j$.
+For $D=0$, extraction at the indicated indices gives $H$ times the
+column of coefficients of $r$ equal to zero. By \eqref{small}, this
+integer matrix is nonsingular over $\mathbb Q$, so $r=0$.
+
+For $D>0$, put $q=rN$. By \eqref{system} and \eqref{bound},
+\[
+ q(x)V(x^2)=0,\qquad
+ \deg q_j\le\max_i(b_i+D+2b_j-b_i)=2b_j+D.
+\]
+Write $q(x)=q_0(x^2)+xq_1(x^2)$ with polynomial rows $q_0,q_1$.
+The even and odd coefficients separately give $q_d(x)V(x)=0$ for
+$d=0,1$, with $\deg (q_d)_j\le b_j+\lfloor D/2\rfloor$.
+Induction on $D$ gives $q_0=q_1=0$. Since \eqref{small} implies
+$\det N(x)\ne0$, we get $r=0$. This proves linear independence over $\mathbb Q[x]$.
+
+\newpage
+\section{A minimal scalar equation}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Set $t_s=x^{2^s}$. To express every dilation at one common argument,
+form matrices with $22$ columns by
+\[
+ O_0(x)=c(x),\qquad
+ O_{s+1}(x)=\begin{pmatrix} O_s(x)N(t_s)\\ c(t_{s+1})\end{pmatrix}.
+\]
+Induction using \eqref{system} gives
+$(A_9(t_i))_{0\le i\le s}=O_s(x)V(t_s)$ as a column identity.
+Starting at $t_0=2$ and squaring modulo $101$ at each step, the same
+elimination as in \eqref{small} gives
+\[
+ \det O_{21}(2)\equiv15,\qquad
+ 2^{2^{21}}\equiv97,\qquad \det N(97)\equiv51\pmod{101}.
+\]
+
+For $M=2^{21}$, the entries of $V(x^M)$ remain independent over
+$\mathbb Q[x]$. Indeed, split any relation row uniquely as
+$\sum_{h=0}^{M-1}x^h r_h(x^M)$. The powers in each residue class
+give $r_h(x)V(x)=0$, hence every $r_h$ vanishes.
+A polynomial relation among $A_9(t_0),\ldots,A_9(t_{21})$ would
+therefore give a row annihilating $O_{21}$ on the left.
+Its nonzero determinant forces that row to vanish.
+
+For $0\le i\le22$ delete row $i$ from $O_{22}$, keeping the remaining
+rows in order, and set
+\begin{equation}\label{minors}
+ p_i(x)=(-1)^i\det\bigl(O_{22}(x)\text{ with row }i\text{ deleted}\bigr).
+\end{equation}
+Prepending a copy of any column to $O_{22}$
+gives a square matrix with a repeated column. Expansion down the first
+column yields $(p_0,\ldots,p_{22})O_{22}=0$. Multiplying by $V(t_{22})$
+gives the desired series identity. Moreover,
+\[
+ p_{22}(x)=\det O_{21}(x)\det N(t_{21}),\qquad
+ p_{22}(2)\equiv15\cdot51\equiv58\pmod{101}.
+\]
+Finally, clearing a common nonzero denominator in a Laurent series
+identity over $\mathbb Q(x)$ preserves the last nonzero coefficient's
+index and yields a polynomial relation in $\mathbb Q[[x]]$.
+\end{proof}
+
+As at modulus five \cite[p.~3]{five}, the last $22$ rows of $O_{22}(x)$ form $O_{21}(x^2)$, so
+$p_0(x)=\det O_{21}(x^2)\ne0$ as well.
+
+\section{Which terms can be omitted?}
+
+For modulus five, Ma and Zhang \cite[Corollaries 3 and 4, p.~3]{five}
+test all maximal minors and recover the constant series. At modulus eight
+the seed coordinate likewise lowers the order by one
+\cite[Corollary 3, p.~3]{eight}. For modulus nine we include the
+constant in the same determinant test. This also gives the order with
+a nonzero right-hand side, in the setting of Adamczewski and Faverjon
+\cite[\S2.1, Lemma 2.2, pp.~562--563]{effective}.
+
+\begin{corollary}\label{support}
+Let $a_9$ be Ding's indicator sequence modulo nine
+\cite[(10.1), p.~31]{ding}. For every integer $h\ge1$, put
+$F_i=\sum_{n\ge0}a_9(n)x^{nh2^i}$ for $0\le i\le22$.
+Any $22$ members of
+\[
+                 1,F_0,F_1,\ldots,F_{22}
+\]
+are independent over $\mathbb C(x)$. Any $23$ have a unique relation
+up to scaling, with every coefficient nonzero.
+Consequently the least $k$ in $\sum_{i=0}^k q_iF_i=b$ with $q_k b\ne0$
+is $21$, both for $q_i,b\in\mathbb Q[x]$ and for $q_i,b\in\mathbb Q(x)$.
+\end{corollary}
+
+\begin{proof}
+The proof in Section~3 works over $\mathbb C$ since the integer
+determinants remain nonzero. The residue-class argument in Section~4
+works for any positive substitution exponent, in particular $h2^{22}$.
+
+Append to $O_{22}(x)$ the row $(1,0,\ldots,0)$ selecting $V_0=1$, and
+call the resulting matrix $L(x)$. For $0\le i<j\le23$, let $D_{ij}$
+be its determinant after deleting rows $i,j$ in zero-based numbering,
+with the other rows kept in order. Starting with $t_0=6$ in the
+recursion of Section~4 and using the elimination of Section~3 gives
+\[
+              \prod_{0\le i<j\le23}D_{ij}(6)\equiv34\pmod{101}.
+\]
+Thus each of the $276$ minors stays nonzero as a polynomial after
+$x\mapsto x^h$. Since $L(x^h)V(x^{h2^{22}})$ has entries
+$F_0,\ldots,F_{22},1$, each choice of $22$ yields an independent
+family. All $24$ lie in a space of dimension $22$, giving the assertion
+on $23$ members.
+
+For the inhomogeneous equation take the rows for $F_0,\ldots,F_{21},1$.
+Their alternating maximal minors give integer polynomials as in
+\eqref{minors}, with both the coefficient of $1$ and the
+coefficient of $F_{21}$ nonzero. An equation of smaller order would
+involve at most $22$ members.
+\end{proof}
+
+\section{Separating the two Stern series}
+
+\begin{corollary}\label{alg}
+Let $A_9(x)=\sum_{n\ge0}a_9(n)x^n$ for Ding's modulus-nine indicator
+sequence \cite[(10.1), p.~31]{ding}. Let $S(x)=\sum_{n\ge0}s(n)x^n$
+for Stern's diatomic sequence \cite[p.~194, (1.)--(3.)]{stern}, indexed as in \cite[(1.4), p.~2]{ding}, with $s(0)=0$, $s(1)=1$, $s(2n)=s(n)$,
+$s(2n+1)=s(n)+s(n+1)$ for $n\ge1$.
+Then $A_9$ and $S$ are algebraically independent over $\mathbb C(x)$.
+\end{corollary}
+
+\begin{proof}
+We use the growth comparison behind Coons's criterion
+\cite[Theorems 2 and 3, p.~3]{coons}. The key is to discard the
+absorbing state, whose two weights already sum to three.
+Put $G(x)=\sum_{j=1}^{22}R_j(x)$, the sum over the active coordinates,
+and let $B$ be the submatrix of $T_0+T_1$ on these same indices.
+Starting with the $22$ unit columns, apply $B$ six times to each.
+The smallest entry of $B^6$ is $1$ and its smallest and largest
+column sums are $243$ and $701$. By Perron--Frobenius, $B$ has a simple
+positive eigenvalue $\lambda$ strictly dominant in modulus. Multiplying
+a positive right eigenvector by $B^6$ and summing gives
+\[
+             2^6<243\le\lambda^6\le701<3^6.
+\]
+No positive power of $\lambda$ is rational. Otherwise all conjugates
+would have modulus $\lambda$, and each is an eigenvalue of the integral
+matrix $B$. Strict dominance would force $\lambda$ to be rational,
+hence an integer. Thus $2,3,\lambda$ are multiplicatively independent.
+
+For $k\ge0$ the sum of the coefficients of $G$ on $2^k\le n<2^{k+1}$ is
+$\mathbf1^t B^k u$, where $\mathbf1$ is the all-ones column and $u$ is the active part of $w(1)$.
+Indeed each appended digit contributes its transition and no absorbed
+path can return. This sum is comparable to $\lambda^k$ by positivity
+of a left Perron vector $v^t$. Indeed $\mathbf1^t$ lies between two
+positive multiples of $v^t$ entrywise, and $v^t B^ku=\lambda^k v^tu>0$.
+For $S$ the corresponding sum is $3^k$, since the two pair maps
+in Section~2 send the total pair $(1,1)$ at level zero to
+$3^k(1,1)$ at level $k$ when all paths are retained.
+
+For $x_r=\exp(-2^{-r})$, $r\ge0$ integral, it follows that
+$G(x_r)\asymp\lambda^r$ and $S(x_r)\asymp3^r$, with positive
+bounds independent of $r$. Indeed the block $k=r$ has weights at
+least $e^{-2}$. For either base $b=\lambda,3$ the earlier blocks
+sum to $O(b^r)$ and the tail is bounded by a constant times
+$b^r\sum_{j\ge0}b^j e^{-2^j}$. These estimates also give convergence
+in the unit disc.
+
+Clear denominators in a putative relation between $G$ and $S$ and
+group terms as $P_{ij}(x)G^iS^j$ with $P_{ij}\in\mathbb C[x]$.
+Since $1-x_r\sim2^{-r}$, each nonzero term at $x_r$ has magnitude
+comparable to $(2^{-d_{ij}}\lambda^i3^j)^r$, where $d_{ij}$ is the
+order of vanishing of $P_{ij}$ at $1$. The bases are distinct, so
+the largest term cannot cancel for large $r$.
+Hence $G,S$ are algebraically independent.
+
+Finally the Stern recurrence gives $xS(x)=(1+x+x^2)S(x^2)$ by parity.
+Thus $S(t_i)\in K=\mathbb C(x,S(x))$ for every $i\ge0$.
+If $A_9,S$ were dependent, transcendence of $S$ would give a nonzero
+polynomial over $K$ annihilating $A_9$. Substitution $x\mapsto t_i$
+is injective on Laurent series and maps $K$ into itself, so each
+$A_9(t_i)$ would be algebraic over $K$.
+Inverting $O_{21}$ recovers $V(t_{21})$ from these dilations.
+Iterating \eqref{system} and applying $E(x)$ then recovers $R(x)$.
+This would make $G$ algebraic over the same field, a contradiction.
+\end{proof}
+
+\paragraph{Scope and verification.}
+The answer concerns the individual series $A_9$ and its pair with $S$.
+Other moduli, $b_2$, $s_{\mathrm{TM}}$ and joint independence
+of the whole family lie outside the argument.
+
+The Lean theorem
+\href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ANineMahlerOrder.lean}{\texttt{ding\_q5\_a\_nine}}
+proves homogeneous minimality at order $22$ over both $\mathbb Q[x]$
+and $\mathbb Q(x)$, the signed-minor identity and the nonzero
+last coefficient using the
+\href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ANineMahlerCertificateData.lean}{coefficient and matrix data}.
+The separate Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/Transcendence.lean}{\texttt{ding\_q5\_original\_indicator}}
+establishes individual transcendence over $\mathbb Q(x)$ for every
+$m\ge2$ by radial growth. Section~6 applies growth comparison to the
+active coordinates to distinguish two series. Corollaries~\ref{support}
+and~\ref{alg} are written proofs. The accompanying \texttt{check.py}
+reproduces the finite determinant and matrix calculations.
+
+\paragraph{Related problems.}
+For item~3 on abelian complexity see He
+\cite[\S2.1 and Theorems~1--2, pp.~2--4]{phase}
+and the later treatment by Ding
+\cite[Proposition~1 and Theorem~1, pp.~3--4]{ruler}.
+For item~4 on the kernel rank of the dual sequence at powers of two,
+see He \cite[Theorem~1, p.~2]{dual}. The two papers by He are
+available from World Research State. Their original Zenodo records
+were removed on 18 December 2026.
+
+\begin{thebibliography}{99}
+\bibitem{af} Boris Adamczewski and Colin Faverjon,
+\emph{M\'ethode de Mahler : relations lin\'eaires, transcendance et applications aux nombres automatiques},
+\href{https://arxiv.org/abs/1508.07158v2}{arXiv:1508.07158v2} (28 October 2016).
+\bibitem{effective} Boris Adamczewski and Colin Faverjon,
+\emph{M\'ethode de Mahler, transcendance et relations lin\'eaires : aspects effectifs},
+J. Th\'eor. Nombres Bordeaux \textbf{30} (2018), 557--573.
+\href{https://doi.org/10.5802/jtnb.1039}{doi:10.5802/jtnb.1039}.
+\bibitem{coons} Michael Coons, \emph{An asymptotic approach in Mahler's method},
+\href{https://arxiv.org/abs/1511.07534v3}{arXiv:1511.07534v3} (13 January 2017).
+\bibitem{ding} Yubo Ding, \emph{Reduction and Complexity of Meta-Automatic and Meta-Regular Sequences},
+\href{https://arxiv.org/abs/2612.17056v2}{arXiv:2612.17056v2} (11 December 2026).
+\bibitem{ruler} Yubo Ding, \emph{Abelian and Factor Complexity of Meta-Automatic Sequences via Ruler Words},
+\href{https://arxiv.org/abs/2612.29266v1}{arXiv:2612.29266v1} (17 December 2026).
+\bibitem{phase} Zixuan He, \emph{Abelian complexity of Fibonacci digit words by exact phase carries},
+\href{https://worldresearchstate.com/research/papers/WRS-P007913/v/1/}{WRS-P007913-v1}
+(12 December 2026). \href{https://openalex.org/W7250726548}{OpenAlex record}.
+\bibitem{dual} Zixuan He, \emph{Minimal binary-kernel dimension of Ding's dual indicator sequence at powers of two},
+\href{https://worldresearchstate.com/research/papers/WRS-P008276/v/1/}{WRS-P008276-v1}
+(12 December 2026). \href{https://openalex.org/W7250725071}{OpenAlex record}.
+\bibitem{five} Haobo Ma and Wenlin Zhang,
+\emph{The minimal $2$-Mahler equation for Ding's modulus-five indicator Stern sequence},
+Zenodo (21 December 2026).
+\href{https://zenodo.org/records/25503759}{doi:10.5281/zenodo.25503759}.
+\bibitem{eight} Haobo Ma and Wenlin Zhang,
+\emph{Mahler orders $21$ and $20$ for Ding's modulus-eight indicator Stern series},
+Zenodo (22 December 2026).
+\href{https://zenodo.org/records/25534794}{doi:10.5281/zenodo.25534794}.
+\bibitem{stern} M. A. Stern, \emph{Ueber eine zahlentheoretische Funktion.}
+J. Reine Angew. Math. \textbf{55} (1858), 193--220.
+\href{https://doi.org/10.1515/crll.1858.55.193}{doi:10.1515/crll.1858.55.193}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

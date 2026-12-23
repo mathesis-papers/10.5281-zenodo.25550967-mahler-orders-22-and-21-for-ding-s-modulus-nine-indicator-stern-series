@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 88898,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "629830f387eee00dd7be6fdc8bbe17e9bd6eb6fda4b8846e6ecf7fb20ce5f040",
+      "sha256": "629830f387eee00dd7be6fdc8bbe17e9bd6eb6fda4b8846e6ecf7fb20ce5f040"
+    },
+    "source": {
+      "bytes": 11444,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "e059579ed5a971a586ffd333aeff694254a91b866eb10e2483ac68f07deae7c1",
+      "sha256": "e059579ed5a971a586ffd333aeff694254a91b866eb10e2483ac68f07deae7c1"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For Ding's open problem 5 (arXiv:2612.17056v2, §13, p. 41), we use two shift identities to prove that the modulus-nine indicator Stern series has least homogeneous 2-Mahler order 22. Allowing a nonzero rational right-hand side gives order 21. Among the first 23 binary dilations and the constant series 1, every subset of size 22 is linearly independent over ℂ(x). We recover the active states from the dilations and use their growth to prove algebraic independence from the classical Stern series.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingOriginalIndicator/ANineMahlerOrder.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 88898,
+      "sha256": "629830f387eee00dd7be6fdc8bbe17e9bd6eb6fda4b8846e6ecf7fb20ce5f040",
+      "url": "/api/v1/collected-papers/ding-2026-original-indicator-mahler-order-modulus-nine/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T20:14:47.290835851Z",
+    "record": "ding-2026-original-indicator-mahler-order-modulus-nine",
+    "repository_name": "10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series",
+    "source": {
+      "bytes": 11444,
+      "sha256": "e059579ed5a971a586ffd333aeff694254a91b866eb10e2483ac68f07deae7c1",
+      "url": "/api/v1/collected-papers/ding-2026-original-indicator-mahler-order-modulus-nine/files/source?version=1"
+    },
+    "title": "Mahler orders 22 and 21 for Ding's modulus-nine indicator Stern series",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T20:14:47.290835851Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "ding-2026-original-indicator-mahler-order-modulus-nine"
+  }
+}
