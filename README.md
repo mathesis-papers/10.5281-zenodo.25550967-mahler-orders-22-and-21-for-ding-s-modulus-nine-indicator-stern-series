@@ -5,13 +5,15 @@
 For Ding's open problem 5 (arXiv:2612.17056v2, §13, p. 41), we use two shift identities to prove that the modulus-nine indicator Stern series has least homogeneous 2-Mahler order 22. Allowing a nonzero rational right-hand side gives order 21. Among the first 23 binary dilations and the constant series 1, every subset of size 22 is linearly independent over ℂ(x). We recover the active states from the dilations and use their growth to prove algebraic independence from the classical Stern series.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25550968](https://doi.org/10.5281/zenodo.25550968)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25550967](https://doi.org/10.5281/zenodo.25550967)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ding-2026-original-indicator-mahler-order-modulus-nine](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-original-indicator-mahler-order-modulus-nine?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Mahler orders 22 and 21 for Ding's modulus-nine indicator Stern series. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-original-indicator-mahler-order-modulus-nine?version=1
+Haobo Ma, Wenlin Zhang (2026). Mahler orders 22 and 21 for Ding's modulus-nine indicator Stern series. Mathesis, version 1. https://doi.org/10.5281/zenodo.25550968
 
 ## Statement progress
 
